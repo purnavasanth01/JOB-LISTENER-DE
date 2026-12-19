@@ -1,0 +1,9 @@
+17:55:30 smartrecruiters:BoschGroup                   349 student jobs (5.6s)
+17:55:30 workday:ag                                   ERROR HTTP 429 for https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs (0.5s)
+17:55:30 workday:3m                                   ERROR HTTP 429 for https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs (0.2s)
+17:55:30 softgarden:fz-juelich.career.softgarden.de   0 student jobs (0.5s)
+17:55:30 smartrecruiters:Continental                  4 student jobs (3.5s)
+17:55:30 rss:www.mpg.de                               0 student jobs (1.0s)
+17:55:30 workday:dow                                  ERROR HTTP 429 for https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/externalcareers/jobs (0.2s)
+17:55:30 workday:valeo                                ERROR HTTP 429 for https://valeo.wd3.myworkdayjobs.com/wday/cxs/valeo/valeo_jobs/jobs (0.5s)
+17:55:30 done in 5.9s: 0 new jobs (0 silent first-look), 0 dropped, 0 waiting for a description, 0 descriptions read, 877 jobs known
